@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+}
+
+.box{
+   #box {
+  width: 100px;
+  height: 100px;
+  background-color: plum;
+  transition: 0.3s;
+} 
+}
